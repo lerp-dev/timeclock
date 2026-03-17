@@ -73,7 +73,7 @@ export default {
 
   async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
     switch (event.cron) {
-      case "*/15 * * * *":
+      case "*/5 * * * *":
         await checkReminders(env);
         break;
       case "0 0 * * *":
